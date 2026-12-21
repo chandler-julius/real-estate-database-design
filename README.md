@@ -63,3 +63,8 @@ SQL DDL statements were developed to create the database and its tables, includi
 ## Project Background
 
 Originally completed as a group project for Introduction to Data Analytics at Ivy Tech Community College. The uploaded materials represent my coursework and contributions to the project.
+## Entity Relationship Diagram
+
+The following diagram illustrates the database structure, including its entities, attributes, primary keys, foreign keys, and relationships.
+
+[View Full Database Diagram (PDF)](diagrams/real-estate-erd.pdf)
